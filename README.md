@@ -166,6 +166,7 @@ These recommendations are based on descriptive findings and should be investigat
 * HR_Analytics_Dashboard.pbix – Power BI dashboard file
 * README.md – Project documentation
 * screenshots/ – Dashboard screenshots
+* WA_Fn-UseC_-HR-Employee-Attrition.csv – Original dataset
 
 ## Author
 
