@@ -42,16 +42,15 @@ The report includes interactive slicers for Department, Gender and Job Role, all
 
 ## Tools & Technologies
 
-* ##### Microsoft Power BI – Dashboard development and visualisation
-* ##### Power Query – Data cleaning, transformation and preparation
-* ##### DAX – Measures and calculated columns
+- **Microsoft Power BI** – Dashboard development and visualisation
+- **Power Query** – Data cleaning, transformation and preparation
+- **DAX** – Measures and calculated columns
 
 ## Dataset
 
 #### IBM HR Analytics Employee Attrition & Performance
 
-Source: Kaggle – IBM HR Analytics Employee Attrition & Performance
-https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
+Source:  [Kaggle – IBM HR Analytics Employee Attrition & Performance](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset)
 
 * Original records: 1,470 employees
 * Original columns: 35
@@ -157,14 +156,10 @@ These recommendations are based on descriptive findings and should be investigat
 
 ## Analytical Limitations
 
-* #### Synthetic Dataset:
-        The analysis uses a public synthetic HR dataset and does not represent real-time organisational workforce data.
-* #### Correlation vs. Causation:
-        Observed patterns indicate associations, not proof that any particular factor directly causes employee attrition.
-* #### Sample Size:
-        Attrition rates in smaller employee groups should be interpreted alongside their corresponding headcounts.
-* #### Currency Information:
-        The original dataset does not clearly establish the currency used for monthly income values.
+- The dataset is a fictional sample dataset and does not represent actual employee records.
+- The analysis is based on historical data and does not establish the causes of employee attrition.
+- Attrition rates show associations and should not be interpreted as proof of causation.
+- The dataset does not provide sufficient context to explain every factor influencing employee decisions.
 
 ## Repository Contents
 
